@@ -1,0 +1,11 @@
+{
+  "name": "consumer-c",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "react": "^17.0.2"
+  }
+}

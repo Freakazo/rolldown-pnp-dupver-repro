@@ -1,0 +1,22 @@
+{
+  "name": "rolldown-pnp-dupver-repro",
+  "private": true,
+  "packageManager": "yarn@4.12.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "verify": "node verify-resolution.mjs"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "vite": "8.1.0"
+  },
+  "dependencies": {
+    "consumer-a": "workspace:*",
+    "consumer-b": "workspace:*",
+    "consumer-c": "workspace:*",
+    "react": "^18.2.0"
+  }
+}
